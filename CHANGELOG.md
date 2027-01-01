@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.3.0 — Global Development Protocol (release candidate)
+## v1.3.0 — Global Development Protocol
 
 - Single-file English and French editions, 15 Always-On Core Rules, three project tiers.
 - Five-stage approval sequence, tiered documentation, one-click testing and verified rollback.

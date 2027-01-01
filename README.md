@@ -2,7 +2,7 @@
 
 # The Development Protocol
 
-**Structured AI development workflow — from quick scripts to commercial games.**
+**Structured AI development workflow — From DrunkGPT to GigaChadGPT.**
 
 **v1.3 · [MIT License](LICENSE) · English / Français · Single-file · ChatGPT / Claude / Coding Agents**
 

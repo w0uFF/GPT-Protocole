@@ -2,17 +2,25 @@
 
 [Home](../README.md) · [Français](SETUP.fr.md) · [Protocol](../protocol/DEVELOPMENT_PROTOCOL.en.md) · [Starter prompt](../protocol/START_PROMPT.en.md)
 
-## 1. Choose your tier
+## 1. Choose one installation method
 
-- **Lite:** script, small tool or prototype. A short roadmap, acceptance note and focused real tests; no mandatory BAT suite, full spec or F9.
-- **Standard:** web app, library, API or desktop app. Core docs, automated tests and packaged/staged checks.
-- **Full:** complete commercial game/product. Ten-field milestone specs, one-click launcher, F9 controls, commercial asset registry and native checks.
+### Recommended: Agent Skill
 
-Discuss an upgrade only when the project grows. Never use a tier to waive privacy, approval, validation or security.
+Use the [Agent Skill](../skills/ai-development-protocol/SKILL.md) if your application supports the open [Agent Skills standard](https://agentskills.io/), local skill discovery and bundled Markdown references. The skill is optional and contains the same v1.3.0 protocol in both languages; it loads only the appropriate reference. No MCP server, paid service or model-specific integration is required.
 
-## 2. Add the single file
+Download the repository ZIP (**Code → Download ZIP**) and extract the complete `skills/ai-development-protocol/` folder. Copy that folder, including `SKILL.md`, `references/` and `LICENSE`, to the location supported by your client:
 
-Download the [English Markdown file from the v1.3.0 release](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.en.md) to use the published version.
+| Client | Project-local skill location |
+| --- | --- |
+| [Codex](https://developers.openai.com/codex/skills) | `.agents/skills/ai-development-protocol/` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/ai-development-protocol/` |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `.agents/skills/ai-development-protocol/` or `.gemini/skills/ai-development-protocol/` |
+
+Activate it explicitly if necessary: `$ai-development-protocol` in Codex, `/ai-development-protocol` in Claude Code, or use your client's skills picker/list (e.g. `/skills list` in Gemini CLI). Ask it to follow the AI Development Protocol and describe your intended project. Desktop/IDE and web capability varies by client and version; verify that your application actually discovers the skill and can read its bundled references. If not, use the Markdown method below. Installing both is unnecessary.
+
+### Alternative: single Markdown file
+
+Download the [English Markdown file from the v1.3.0 release](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.en.md) to use the published version. No support for skills is required. Follow the relevant instructions below.
 
 ### ChatGPT Projects / Claude Projects
 
@@ -29,6 +37,14 @@ Place the protocol in a suitable project-local location, reference it from AGENT
 ### Plain turn-based chat
 
 Attach the protocol and paste the starter prompt. Get a concise end-of-turn status and copyable continuation when meaningful work remains. Do not expect unsolicited notifications or unattended work; those require a supported background workflow. Reattach context in a new chat when necessary.
+
+## 2. Let the assistant recommend a tier
+
+- **Lite:** script, small tool or prototype. A short roadmap, acceptance note and focused real tests; no mandatory BAT suite, full spec or F9.
+- **Standard:** web app, library, API or desktop app. Core docs, automated tests and packaged/staged checks.
+- **Full:** complete commercial game/product. Ten-field milestone specs, one-click launcher, F9 controls, commercial asset registry and native checks.
+
+The assistant recommends the smallest suitable tier at Discovery; you do not need to prepare tier-specific files. Discuss an upgrade only when the project grows. Never use a tier to waive privacy, approval, validation or security.
 
 ## 3. Start and keep it current
 

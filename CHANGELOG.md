@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added an optional Agent Skill for compatible coding agents, recommended when supported; the standalone Markdown workflow remains available.
+- Updated both setup guides with installation requirements and activation instructions.
+
 ## v1.3.0 — Global Development Protocol
 
 - Single-file English and French editions, 15 Always-On Core Rules, three project tiers.

@@ -2,17 +2,25 @@
 
 [Accueil](../README.md) · [English](SETUP.en.md) · [Protocole](../protocol/DEVELOPMENT_PROTOCOL.fr.md) · [Prompt de démarrage](../protocol/START_PROMPT.fr.md)
 
-## 1. Choisir le niveau
+## 1. Choisir une seule méthode d’installation
 
-- **Lite :** script, petit outil ou prototype. Feuille de route courte, note d'acceptation et tests réels ciblés ; aucune suite BAT, spécification complète ni F9 imposés.
-- **Standard :** application web, bibliothèque, API ou application de bureau. Docs principales, tests automatisés et vérifications paquet/staging.
-- **Full :** jeu/produit commercial complet. Specs de jalons en dix champs, lanceur en un clic, contrôles F9, registre des assets commerciaux, tests natifs.
+### Recommandé : Agent Skill
 
-Discuter d'une montée en niveau seulement si le projet grandit. Aucun niveau n'autorise à négliger confidentialité, approbation, vérification ou sécurité.
+Utilisez le [Skill](../skills/ai-development-protocol/SKILL.md) si votre application prend en charge le [standard ouvert Agent Skills](https://agentskills.io/), la découverte de skills locaux et leurs références Markdown intégrées. Le Skill est facultatif et contient le même protocole v1.3.0 dans les deux langues ; il charge uniquement la référence appropriée. Aucun serveur MCP, service payant ni intégration propre à un modèle n’est requis.
 
-## 2. Ajouter le fichier unique
+Téléchargez le ZIP du dépôt (**Code → Download ZIP**) et extrayez le dossier complet `skills/ai-development-protocol/`. Copiez ce dossier, avec `SKILL.md`, `references/` et `LICENSE`, à l’emplacement pris en charge par votre client :
 
-Téléchargez le [fichier Markdown français de la release v1.3.0](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.fr.md) pour utiliser la version publiée.
+| Client | Emplacement du skill dans le projet |
+| --- | --- |
+| [Codex](https://developers.openai.com/codex/skills) | `.agents/skills/ai-development-protocol/` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/ai-development-protocol/` |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `.agents/skills/ai-development-protocol/` ou `.gemini/skills/ai-development-protocol/` |
+
+Activez-le explicitement si nécessaire : `$ai-development-protocol` dans Codex, `/ai-development-protocol` dans Claude Code, ou utilisez le sélecteur/la liste des skills de votre client (p. ex. `/skills list` dans Gemini CLI). Demandez-lui de suivre l’AI Development Protocol et décrivez votre projet. La prise en charge sur desktop/IDE et web varie selon le client et sa version ; vérifiez que votre application détecte bien le Skill et peut lire ses références intégrées. Sinon, utilisez la méthode Markdown ci-dessous. Installer les deux est inutile.
+
+### Alternative : fichier Markdown unique
+
+Téléchargez le [fichier Markdown français de la release v1.3.0](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.fr.md) pour utiliser la version publiée. Aucune prise en charge des skills n’est nécessaire. Suivez les instructions correspondant à votre cas ci-dessous.
 
 ### Projets ChatGPT / Projets Claude
 
@@ -29,6 +37,14 @@ Placer le protocole dans un emplacement local approprié au projet ; le référe
 ### Chat classique tour par tour
 
 Joindre le protocole et coller le prompt de démarrage. Obtenir un état de fin de tour concis et une reprise copiable s'il reste du travail significatif. Ne pas attendre de notifications spontanées ou de travail autonome : un workflow d'arrière-plan compatible est nécessaire. Joindre à nouveau le contexte dans une nouvelle conversation si besoin.
+
+## 2. Laisser l’assistant recommander un niveau
+
+- **Lite :** script, petit outil ou prototype. Feuille de route courte, note d'acceptation et tests réels ciblés ; aucune suite BAT, spécification complète ni F9 imposés.
+- **Standard :** application web, bibliothèque, API ou application de bureau. Docs principales, tests automatisés et vérifications paquet/staging.
+- **Full :** jeu/produit commercial complet. Specs de jalons en dix champs, lanceur en un clic, contrôles F9, registre des assets commerciaux, tests natifs.
+
+Discuter d'une montée en niveau seulement si le projet grandit. Aucun niveau n'autorise à négliger confidentialité, approbation, vérification ou sécurité.
 
 ## 3. Démarrer et maintenir à jour
 

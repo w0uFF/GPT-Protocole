@@ -18,17 +18,27 @@ AI Development Protocol is a single-file workflow for AI-assisted software devel
 
 ## Quick start
 
-1. Download **one Markdown file** in your preferred language (English or French).
-2. Add it to your ChatGPT Project, Claude Project, or coding agent's workspace.
-3. Start your project using the [English starter prompt](protocol/START_PROMPT.en.md) or [prompt français](protocol/START_PROMPT.fr.md). Describe your project; if you are unsure which tier to choose, leave that decision to the assistant during Discovery.
+Choose **one** installation method. Both use the same protocol and support all three project tiers.
 
-**No separate installation or tier-specific download is required.** The same protocol and starter prompt cover Lite, Standard, and Full. The assistant applies the relevant requirements based on the scope of your project.
+### Recommended: Agent Skill (if supported)
+
+If your AI application or coding agent supports the open [Agent Skills standard](https://agentskills.io/), install the [AI Development Protocol skill](skills/ai-development-protocol/SKILL.md). It requires a client that can discover and load local skills, including their bundled reference files. Codex, Claude Code and Gemini CLI are examples; check your client's supported installation method and version.
+
+1. Download the repository ZIP from GitHub using **Code → Download ZIP**, then extract the complete `skills/ai-development-protocol/` folder.
+2. Install it in the appropriate skills directory for your client, as described in the [English setup guide](docs/SETUP.en.md) or [guide français](docs/SETUP.fr.md).
+3. Activate the skill and describe your project. The assistant recommends the appropriate tier during Discovery.
+
+### Alternative: single Markdown file (works without skills)
+
+If your client does not support Agent Skills, or you prefer a plain chat or Project, download **one Markdown file** in English or French using the links above. Attach it to your ChatGPT Project, Claude Project, or coding agent's workspace, then use the [English starter prompt](protocol/START_PROMPT.en.md) or [prompt français](protocol/START_PROMPT.fr.md).
+
+**No additional setup or tier-specific download is required for the Markdown method.** Do not install both methods. Neither method requires a paid service, MCP server or specific AI model. The assistant applies the relevant requirements based on your project's scope.
 
 [Detailed English setup guide](docs/SETUP.en.md) · [Guide d'installation français](docs/SETUP.fr.md)
 
 ## How the assistant adapts to your project
 
-You do not need to prepare any of the documents, scripts or tests listed below. Once you share the protocol and describe your project, the assistant recommends a tier and creates or updates the relevant material as development progresses.
+You do not need to prepare any of the documents, scripts or tests listed below. Once you activate the skill or share the Markdown file and describe your project, the assistant recommends a tier and creates or updates the relevant material as development progresses.
 
 | Tier | Typical project | What the assistant applies |
 | --- | --- | --- |

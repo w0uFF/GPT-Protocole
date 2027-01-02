@@ -1,6 +1,6 @@
 # AI Development Protocol
 
-**Structured AI development workflow — From DrunkGPT to GigaChadGPT.**
+**From prompts to verified software.**
 
 [![Protocol v1.3.0](docs/assets/version.svg)](https://github.com/w0uFF/AI-Development-Protocol/releases/tag/v1.3.0) [![MIT License](docs/assets/license.svg)](LICENSE) [![English protocol](docs/assets/english.svg)](protocol/DEVELOPMENT_PROTOCOL.en.md) [![Protocole français](docs/assets/french.svg)](protocol/DEVELOPMENT_PROTOCOL.fr.md)
 

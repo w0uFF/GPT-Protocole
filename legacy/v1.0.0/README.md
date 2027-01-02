@@ -4,8 +4,8 @@ This is the original 13-file General Protocol, preserved for everyday non-techni
 
 | English | Français |
 | --- | --- |
-| [Original ZIP](https://github.com/w0uFF/GPT-Protocole/releases/download/ENv1.0.0/GPT-Protocol-EN.zip) | [ZIP original](https://github.com/w0uFF/GPT-Protocole/releases/download/v1.0.0/GPT-Protocol-FR.zip) |
-| [Release ENv1.0.0](https://github.com/w0uFF/GPT-Protocole/releases/tag/ENv1.0.0) | [Release v1.0.0](https://github.com/w0uFF/GPT-Protocole/releases/tag/v1.0.0) |
+| [Original ZIP](https://github.com/w0uFF/AI-Development-Protocol/releases/download/ENv1.0.0/GPT-Protocol-EN.zip) | [ZIP original](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.0.0/GPT-Protocol-FR.zip) |
+| [Release ENv1.0.0](https://github.com/w0uFF/AI-Development-Protocol/releases/tag/ENv1.0.0) | [Release v1.0.0](https://github.com/w0uFF/AI-Development-Protocol/releases/tag/v1.0.0) |
 | [English guide](docs/README.en.md) | [Guide français](docs/README.fr.md) |
 | [English files](en/START_HERE.md) | [Fichiers français](fr/START_HERE.md) |
 

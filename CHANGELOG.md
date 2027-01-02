@@ -13,4 +13,4 @@ v1.1 and v1.2 were development iterations of the software workflow, not public r
 
 ## v1.0.0 — General Protocol
 
-Original 13-file general-purpose English/French packs, preserved under [legacy/v1.0.0](legacy/v1.0.0/README.md). Original [ENv1.0.0](https://github.com/w0uFF/GPT-Protocole/releases/tag/ENv1.0.0) and [v1.0.0](https://github.com/w0uFF/GPT-Protocole/releases/tag/v1.0.0) remain unchanged.
+Original 13-file general-purpose English/French packs, preserved under [legacy/v1.0.0](legacy/v1.0.0/README.md). Original [ENv1.0.0](https://github.com/w0uFF/AI-Development-Protocol/releases/tag/ENv1.0.0) and [v1.0.0](https://github.com/w0uFF/AI-Development-Protocol/releases/tag/v1.0.0) remain unchanged.

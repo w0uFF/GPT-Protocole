@@ -1,10 +1,10 @@
 <div align="center">
 
-# The Development Protocol
+# AI Development Protocol
 
 **Structured AI development workflow — From DrunkGPT to GigaChadGPT.**
 
-**v1.3 · [MIT License](LICENSE) · English / Français · Single-file · ChatGPT / Claude / Coding Agents**
+**v1.3.0 · [MIT License](LICENSE) · English / Français**
 
 [**English protocol**](protocol/DEVELOPMENT_PROTOCOL.en.md) · [**Protocole français**](protocol/DEVELOPMENT_PROTOCOL.fr.md)
 
@@ -12,7 +12,9 @@ Open either file above and select **Raw / Download raw file** to save the comple
 
 </div>
 
-## 30-second setup
+AI Development Protocol is a single-file workflow for AI-assisted software development. It defines what to agree on before implementation, how to verify changes, and when a project is ready for release. It works with scripts, applications and commercial games without requiring a specific AI provider or toolchain.
+
+## Quick start
 
 1. Download one Markdown protocol in your preferred language.
 2. Upload it to your ChatGPT Project, Claude Project, or coding agent's workspace.
@@ -30,10 +32,10 @@ Open either file above and select **Raw / Download raw file** to save the comple
 
 Choose the smallest useful tier at Discovery. Scale up only when necessary. All three follow the same approval, safety and verification principles.
 
-## What it actually enforces
+## Core workflow
 
 - **Five stages:** Discovery → approved Roadmap → separately approved Specification → Implementation → Release readiness.
-- **No wasted CI minutes:** no routine hosted-runner spending or GitHub Actions Artifacts; optional authorized self-hosted runner.
+- **CI cost control:** avoid unnecessary hosted-runner usage and Actions Artifacts. Public open-source projects may use standard hosted CI with explicit approval; self-hosted runners are optional.
 - **One-click testing:** stable launcher, SHA-256 verification, verified deltas, isolated test scenarios and rollback.
 - **F9 live tuning:** developer-only, typed bounded controls and versioned tuning profiles, removed from production.
 - **Two-attempt reset:** one code/config change plus rebuild/test per attempt; stop blind retries after two failures.
@@ -46,13 +48,13 @@ Choose the smallest useful tier at Discovery. Scale up only when necessary. All 
 
 This is a set of instructions, not a software agent, browser extension, CI provider or guarantee of results. It cannot grant permissions, create reliable persistent memory, guarantee interactive buttons or make a turn-based chat work unattended. Behavior depends on the client, tools, context, model and applicable policies. Review actual changes and approvals before public release.
 
-## Old Version (v1.0.0)
+## Legacy release (v1.0.0)
 
-The original 13-file **ChatGPT General Protocol** remains available for everyday non-technical tasks (writing, learning, personal planning) and users who prefer the modular pack. Its original release URLs and ZIPs remain unchanged.
+The original 13-file **ChatGPT General Protocol** remains available for everyday non-technical tasks (writing, learning, personal planning) and users who prefer the modular pack. Its original tags and ZIPs are preserved; the previous repository URLs redirect to this repository.
 
 - [Old version archive](legacy/v1.0.0/README.md)
-- [English ZIP](https://github.com/w0uFF/GPT-Protocole/releases/download/ENv1.0.0/GPT-Protocol-EN.zip) · [English guide](legacy/v1.0.0/docs/README.en.md) · [English release](https://github.com/w0uFF/GPT-Protocole/releases/tag/ENv1.0.0)
-- [French ZIP](https://github.com/w0uFF/GPT-Protocole/releases/download/v1.0.0/GPT-Protocol-FR.zip) · [Guide français](legacy/v1.0.0/docs/README.fr.md) · [French release](https://github.com/w0uFF/GPT-Protocole/releases/tag/v1.0.0)
+- [English ZIP](https://github.com/w0uFF/AI-Development-Protocol/releases/download/ENv1.0.0/GPT-Protocol-EN.zip) · [English guide](legacy/v1.0.0/docs/README.en.md) · [English release](https://github.com/w0uFF/AI-Development-Protocol/releases/tag/ENv1.0.0)
+- [French ZIP](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.0.0/GPT-Protocol-FR.zip) · [Guide français](legacy/v1.0.0/docs/README.fr.md) · [French release](https://github.com/w0uFF/AI-Development-Protocol/releases/tag/v1.0.0)
 - [YouTube installation and usage tutorial](https://www.youtube.com/watch?v=coU8KSVffeQ) — demonstrates **v1.0.0**, not v1.3.
 
 ## Project

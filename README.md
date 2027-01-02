@@ -12,8 +12,6 @@ Build software with AI from an agreed plan to a verified release, from prototype
 
 ## Video walkthrough
 
-**[▶ Watch on YouTube](https://www.youtube.com/watch?v=GZ_GVixeCqg)** · 2:57
-
 <a href="https://www.youtube.com/watch?v=GZ_GVixeCqg"><img src="docs/assets/video-walkthrough.svg" width="640" alt="Play the AI Development Protocol introduction on YouTube"></a>
 
 [Skip to installation](#get-started)

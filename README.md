@@ -10,6 +10,14 @@ Build software with AI from an agreed plan to a verified release, from prototype
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/agents/chatgpt-dark.svg"><img src="docs/assets/agents/chatgpt-light.svg" width="20" height="20" alt=""></picture>&nbsp;<b>ChatGPT</b> &nbsp;·&nbsp; <img src="docs/assets/agents/claude.svg" width="20" height="20" alt="">&nbsp;<b>Claude</b> &nbsp;·&nbsp; <img src="docs/assets/agents/codex.svg" width="20" height="20" alt="">&nbsp;<b>Codex</b> &nbsp;·&nbsp; <img src="docs/assets/agents/gemini.svg" width="20" height="20" alt="">&nbsp;<b>Gemini&nbsp;CLI</b> &nbsp;·&nbsp; <img src="docs/assets/agents/other.svg" width="20" height="20" alt="">&nbsp;<b>Other&nbsp;coding&nbsp;agents</b></p>
 
+## Video walkthrough
+
+**[▶ Watch on YouTube](https://www.youtube.com/watch?v=GZ_GVixeCqg)** · 2:57
+
+<a href="https://www.youtube.com/watch?v=GZ_GVixeCqg"><img src="docs/assets/video-walkthrough.svg" width="640" alt="Play the AI Development Protocol introduction on YouTube"></a>
+
+[Skip to installation](#get-started)
+
 ## Get started
 
 Choose **one** method. The assistant applies the same protocol either way.
@@ -38,14 +46,6 @@ For **Codex, Claude Code or Gemini CLI**, extract the `ai-development-protocol` 
 No specific AI model, MCP server, paid service or tier-specific download is required. You do not need to prepare any project documents before starting. The assistant creates them as needed.
 
 [Full setup guide (EN)](docs/SETUP.en.md) · [Guide complet (FR)](docs/SETUP.fr.md) · [Starter prompt (EN)](protocol/START_PROMPT.en.md) · [Prompt (FR)](protocol/START_PROMPT.fr.md)
-
-## Video walkthrough
-
-A 3-minute introduction to the protocol, a real regression-test example, and the two installation methods.
-
-<a href="https://www.youtube.com/watch?v=GZ_GVixeCqg"><img src="https://i.ytimg.com/vi/GZ_GVixeCqg/maxresdefault.jpg" alt="Watch AI Development Protocol: I Fixed the Endless AI Coding Loop (Here's How You Can Too)" width="640"></a>
-
-[Watch on YouTube](https://www.youtube.com/watch?v=GZ_GVixeCqg) · 2:57 · English narration and captions
 
 ## How it works
 

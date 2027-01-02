@@ -4,33 +4,30 @@
 
 [![Protocol v1.3.0](docs/assets/version.svg)](https://github.com/w0uFF/AI-Development-Protocol/releases/tag/v1.3.0) [![MIT License](docs/assets/license.svg)](LICENSE) [![English protocol](docs/assets/english.svg)](protocol/DEVELOPMENT_PROTOCOL.en.md) [![Protocole français](docs/assets/french.svg)](protocol/DEVELOPMENT_PROTOCOL.fr.md)
 
-Build software with AI from an agreed plan to a verified release. A provider-independent workflow for developers using ChatGPT, Claude, Codex, Gemini CLI and other coding agents, from quick scripts to commercial games.
+Build software with AI from an agreed plan to a verified release. For ChatGPT, Claude, Codex, Gemini CLI and other coding agents, from quick scripts to commercial games.
 
 ## Get started
 
 Choose **one** method. The assistant applies the same protocol either way.
 
-### Agent Skill · Recommended
+- **Agent Skill (recommended):** [Download Skill ZIP](https://raw.githubusercontent.com/w0uFF/AI-Development-Protocol/main/downloads/AI-Development-Protocol-Skill.zip) · for clients that support [Agent Skills](https://agentskills.io/).
+- **Standalone Markdown:** [Download EN](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.en.md) · [Télécharger FR](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.fr.md) · works without Skills.
 
-[**Download Skill ZIP**](https://raw.githubusercontent.com/w0uFF/AI-Development-Protocol/main/downloads/AI-Development-Protocol-Skill.zip) · [Install guide (EN)](docs/SETUP.en.md#recommended-agent-skill) · [Guide (FR)](docs/SETUP.fr.md#recommandé--agent-skill)
+### Which application do you use?
 
-Extract the `ai-development-protocol` folder once, then follow the instruction for your coding agent:
+For **Codex, Claude Code or Gemini CLI**, extract the `ai-development-protocol` folder from the Skill ZIP into the corresponding project directory:
 
-| Application | Install in your project and activate |
-| --- | --- |
-| **Codex** | `.agents/skills/` → `$ai-development-protocol` |
-| **Claude Code** | `.claude/skills/` → `/ai-development-protocol` |
-| **Gemini CLI** | `.agents/skills/` or `.gemini/skills/` → discover with `/skills list` |
+| Application | Install under | Activate / discover |
+| --- | --- | --- |
+| Codex | `.agents/skills/` | `$ai-development-protocol` |
+| Claude Code | `.claude/skills/` | `/ai-development-protocol` |
+| Gemini CLI | `.agents/skills/` or `.gemini/skills/` | `/skills list` |
 
-Requires a client that supports [Agent Skills](https://agentskills.io/) and bundled references. Restart/refresh skill discovery if needed.
+[Skill install guide (EN)](docs/SETUP.en.md#recommended-agent-skill) · [Guide (FR)](docs/SETUP.fr.md#recommandé--agent-skill)
 
-### Markdown · No Skills support required
-
-[**Download English (.md)**](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.en.md) · [**Télécharger français (.md)**](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.fr.md)
-
-- **ChatGPT Projects / Claude Projects:** attach the Markdown file to project knowledge or sources.
-- **Regular chat:** attach the Markdown file directly to the conversation.
-- **Other AI apps and coding agents:** use the Skill if supported; otherwise attach or reference the Markdown file in your workspace.
+- **ChatGPT Projects / Claude Projects:** attach one Markdown file to project knowledge or sources if Skills are unavailable.
+- **Regular chat:** attach the Markdown directly to the conversation.
+- **Other AI apps and coding agents:** use the Skill when supported; otherwise attach or reference the Markdown in your workspace.
 
 **Start with one request:**
 

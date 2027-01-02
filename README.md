@@ -26,9 +26,11 @@ AI Development Protocol is a single-file workflow for AI-assisted software devel
 
 [Detailed English setup guide](docs/SETUP.en.md) · [Guide d'installation français](docs/SETUP.fr.md)
 
-## Choose your tier
+## How the assistant adapts to your project
 
-| Tier | For | Required workflow |
+You do not need to prepare any of the documents, scripts or tests listed below. Once you share the protocol and describe your project, the assistant recommends a tier and creates or updates the relevant material as development progresses.
+
+| Tier | Typical project | What the assistant applies |
 | --- | --- | --- |
 | Lite | Scripts, prototypes, small tools | AGENTS.md, short Roadmap, compact acceptance note, focused real tests |
 | Standard | Web apps, libraries, APIs, desktop software | Core docs, automated integration/regression tests, actual staging or packaged check |

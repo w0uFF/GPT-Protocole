@@ -39,6 +39,14 @@ No specific AI model, MCP server, paid service or tier-specific download is requ
 
 [Full setup guide (EN)](docs/SETUP.en.md) · [Guide complet (FR)](docs/SETUP.fr.md) · [Starter prompt (EN)](protocol/START_PROMPT.en.md) · [Prompt (FR)](protocol/START_PROMPT.fr.md)
 
+## Video walkthrough
+
+A 3-minute introduction to the protocol, a real regression-test example, and the two installation methods.
+
+<a href="https://www.youtube.com/watch?v=GZ_GVixeCqg"><img src="https://i.ytimg.com/vi/GZ_GVixeCqg/maxresdefault.jpg" alt="Watch AI Development Protocol: I Fixed the Endless AI Coding Loop (Here's How You Can Too)" width="640"></a>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=GZ_GVixeCqg) · 2:57 · English narration and captions
+
 ## How it works
 
 **Discovery → Roadmap approval → Specification approval → Implementation → Release readiness**

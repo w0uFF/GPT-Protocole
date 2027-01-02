@@ -2,6 +2,8 @@
 
 [Accueil](../README.md) · [English](SETUP.en.md) · [Protocole](../protocol/DEVELOPMENT_PROTOCOL.fr.md) · [Prompt de démarrage](../protocol/START_PROMPT.fr.md)
 
+[Voir la vidéo de démarrage](https://www.youtube.com/watch?v=GZ_GVixeCqg&t=129s) (en anglais, avec sous-titres) pour découvrir les deux méthodes d’installation.
+
 ## 1. Choisir une seule méthode d’installation
 
 ### Recommandé : Agent Skill

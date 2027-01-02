@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Français](SETUP.fr.md) · [Protocol](../protocol/DEVELOPMENT_PROTOCOL.en.md) · [Starter prompt](../protocol/START_PROMPT.en.md)
 
+[Watch the quick-start video](https://www.youtube.com/watch?v=GZ_GVixeCqg&t=129s) (English, with captions) for a walkthrough of both installation methods.
+
 ## 1. Choose one installation method
 
 ### Recommended: Agent Skill

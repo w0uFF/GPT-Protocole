@@ -1,9 +1,9 @@
-# Prompt de démarrage — Protocole de développement v1.3
+# Prompt de démarrage — Protocole de développement v1.3.0
 
 Choisir un niveau et remplacer les champs entre crochets. Joindre [le protocole français](DEVELOPMENT_PROTOCOL.fr.md).
 
 ~~~text
-Lis et applique le protocole de développement v1.3 joint et le AGENTS.md du projet, s'il existe. Si un fichier manque, indique-le.
+Lis et applique le protocole de développement v1.3.0 joint et le AGENTS.md du projet, s'il existe. Si un fichier manque, indique-le.
 
 Projet : [concept / dépôt / assets existants]
 Visibilité : [privée par défaut pour les travaux non publiés ou commerciaux / open source public explicitement choisi]

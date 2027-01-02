@@ -12,6 +12,8 @@ Discuss an upgrade only when the project grows. Never use a tier to waive privac
 
 ## 2. Add the single file
 
+Download the [English Markdown file from the v1.3.0 release](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.en.md) to use the published version.
+
 ### ChatGPT Projects / Claude Projects
 
 Create or open the intended Project. Add the one Markdown file to project sources/knowledge; where offered, add project instructions telling the assistant to read the protocol and the repository AGENTS.md before changing anything. Start a conversation in that Project with the starter prompt. Files and instructions may not follow you to other conversations; verify accessibility.

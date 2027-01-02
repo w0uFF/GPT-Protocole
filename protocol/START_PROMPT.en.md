@@ -1,9 +1,9 @@
-# Starter prompt — Development Protocol v1.3
+# Starter prompt — Development Protocol v1.3.0
 
 Choose one tier and replace the bracketed fields. Attach [the English protocol](DEVELOPMENT_PROTOCOL.en.md).
 
 ~~~text
-Read and follow the attached Development Protocol v1.3 and the project's AGENTS.md, if present. If a file is missing, say so.
+Read and follow the attached Development Protocol v1.3.0 and the project's AGENTS.md, if present. If a file is missing, say so.
 
 Project: [concept / repository / existing assets]
 Visibility: [private by default for unreleased or commercial work / explicitly public open-source]

@@ -8,7 +8,9 @@
 
 [**English protocol**](protocol/DEVELOPMENT_PROTOCOL.en.md) · [**Protocole français**](protocol/DEVELOPMENT_PROTOCOL.fr.md)
 
-Open either file above and select **Raw / Download raw file** to save the complete Markdown.
+[Download v1.3.0 (EN)](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.en.md) · [Télécharger v1.3.0 (FR)](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.fr.md)
+
+Use the release downloads for a fixed copy, or open either source file to read the current edition.
 
 </div>
 

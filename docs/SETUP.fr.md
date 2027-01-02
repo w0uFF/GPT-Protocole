@@ -12,6 +12,8 @@ Discuter d'une montée en niveau seulement si le projet grandit. Aucun niveau n'
 
 ## 2. Ajouter le fichier unique
 
+Téléchargez le [fichier Markdown français de la release v1.3.0](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.fr.md) pour utiliser la version publiée.
+
 ### Projets ChatGPT / Projets Claude
 
 Créer ou ouvrir le bon Projet. Ajouter le fichier Markdown à ses sources/connaissances ; si disponible, ajouter des instructions de projet demandant à l'assistant de lire le protocole et le AGENTS.md du dépôt avant toute modification. Démarrer une conversation dans ce Projet avec le prompt de démarrage. Les fichiers/instructions peuvent ne pas suivre dans d'autres conversations ; vérifier l'accès.

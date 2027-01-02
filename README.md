@@ -18,9 +18,11 @@ AI Development Protocol is a single-file workflow for AI-assisted software devel
 
 ## Quick start
 
-1. Download one Markdown protocol in your preferred language.
-2. Upload it to your ChatGPT Project, Claude Project, or coding agent's workspace.
-3. Pick **Lite**, **Standard**, or **Full** and paste the matching [English starter prompt](protocol/START_PROMPT.en.md) / [prompt français](protocol/START_PROMPT.fr.md).
+1. Download **one Markdown file** in your preferred language (English or French).
+2. Add it to your ChatGPT Project, Claude Project, or coding agent's workspace.
+3. Start your project using the [English starter prompt](protocol/START_PROMPT.en.md) or [prompt français](protocol/START_PROMPT.fr.md). Describe your project; if you are unsure which tier to choose, leave that decision to the assistant during Discovery.
+
+**No separate installation or tier-specific download is required.** The same protocol and starter prompt cover Lite, Standard, and Full. The assistant applies the relevant requirements based on the scope of your project.
 
 [Detailed English setup guide](docs/SETUP.en.md) · [Guide d'installation français](docs/SETUP.fr.md)
 
@@ -32,7 +34,7 @@ AI Development Protocol is a single-file workflow for AI-assisted software devel
 | Standard | Web apps, libraries, APIs, desktop software | Core docs, automated integration/regression tests, actual staging or packaged check |
 | Full / Commercial Game or Product | Complete games and commercial products | Complete workflow, ten-field scene specs, one-click test launcher, F9 live tuning, license registry, fresh-eyes QA |
 
-Choose the smallest useful tier at Discovery. Scale up only when necessary. All three follow the same approval, safety and verification principles.
+The assistant recommends the smallest suitable tier at Discovery and confirms it with you. If the project grows, you can increase the tier without replacing the protocol. All three share the same approval, safety and verification principles.
 
 ## Core workflow
 

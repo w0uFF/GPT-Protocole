@@ -17,11 +17,9 @@ Choose **one** method. The assistant applies the same protocol either way.
 
 For **Codex, Claude Code or Gemini CLI**, extract the `ai-development-protocol` folder from the Skill ZIP into the corresponding project directory:
 
-| Application | Install under | Activate / discover |
-| --- | --- | --- |
-| Codex | `.agents/skills/` | `$ai-development-protocol` |
-| Claude Code | `.claude/skills/` | `/ai-development-protocol` |
-| Gemini CLI | `.agents/skills/` or `.gemini/skills/` | `/skills list` |
+- **Codex:** `.agents/skills/` · activate `$ai-development-protocol`.
+- **Claude Code:** `.claude/skills/` · activate `/ai-development-protocol`.
+- **Gemini CLI:** `.agents/skills/` or `.gemini/skills/` · discover with `/skills list`.
 
 [Skill install guide (EN)](docs/SETUP.en.md#recommended-agent-skill) · [Guide (FR)](docs/SETUP.fr.md#recommandé--agent-skill)
 

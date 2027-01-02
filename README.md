@@ -8,7 +8,7 @@ Build software with AI from an agreed plan to a verified release, from quick scr
 
 **Works with:**
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/agents/chatgpt-dark.svg"><img src="docs/assets/agents/chatgpt-light.svg" width="20" height="20" alt=""></picture> <b>ChatGPT</b>&nbsp; · &nbsp;<img src="docs/assets/agents/claude.svg" width="20" height="20" alt=""> <b>Claude</b>&nbsp; · &nbsp;<img src="docs/assets/agents/codex.svg" width="20" height="20" alt=""> <b>Codex</b>&nbsp; · &nbsp;<img src="docs/assets/agents/gemini.svg" width="20" height="20" alt=""> <b>Gemini CLI</b>&nbsp; · &nbsp;<img src="docs/assets/agents/other.svg" width="20" height="20" alt=""> <b>Other coding agents</b></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/agents/chatgpt-dark.svg"><img src="docs/assets/agents/chatgpt-light.svg" width="20" height="20" alt=""></picture>&nbsp;<b>ChatGPT</b> &nbsp;·&nbsp; <img src="docs/assets/agents/claude.svg" width="20" height="20" alt="">&nbsp;<b>Claude</b> &nbsp;·&nbsp; <img src="docs/assets/agents/codex.svg" width="20" height="20" alt="">&nbsp;<b>Codex</b> &nbsp;·&nbsp; <img src="docs/assets/agents/gemini.svg" width="20" height="20" alt="">&nbsp;<b>Gemini&nbsp;CLI</b> &nbsp;·&nbsp; <img src="docs/assets/agents/other.svg" width="20" height="20" alt="">&nbsp;<b>Other&nbsp;coding&nbsp;agents</b></p>
 
 ## Get started
 

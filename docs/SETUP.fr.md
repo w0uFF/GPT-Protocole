@@ -8,7 +8,7 @@
 
 Utilisez le [Skill](../skills/ai-development-protocol/SKILL.md) si votre application prend en charge le [standard ouvert Agent Skills](https://agentskills.io/), la découverte de skills locaux et leurs références Markdown intégrées. Le Skill est facultatif et contient le même protocole v1.3.0 dans les deux langues ; il charge uniquement la référence appropriée. Aucun serveur MCP, service payant ni intégration propre à un modèle n’est requis.
 
-Téléchargez le [ZIP du Skill autonome](../downloads/AI-Development-Protocol-Skill.zip?raw=true) et extrayez le dossier complet `ai-development-protocol/`. Copiez ce dossier, avec `SKILL.md`, `references/` et `LICENSE`, à l’emplacement pris en charge par votre client :
+Téléchargez le [ZIP du Skill autonome](https://raw.githubusercontent.com/w0uFF/AI-Development-Protocol/main/downloads/AI-Development-Protocol-Skill.zip) et extrayez le dossier complet `ai-development-protocol/`. Copiez ce dossier, avec `SKILL.md`, `references/` et `LICENSE`, à l’emplacement pris en charge par votre client :
 
 | Client | Emplacement du skill dans le projet |
 | --- | --- |

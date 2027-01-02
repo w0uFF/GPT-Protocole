@@ -8,7 +8,7 @@
 
 Use the [Agent Skill](../skills/ai-development-protocol/SKILL.md) if your application supports the open [Agent Skills standard](https://agentskills.io/), local skill discovery and bundled Markdown references. The skill is optional and contains the same v1.3.0 protocol in both languages; it loads only the appropriate reference. No MCP server, paid service or model-specific integration is required.
 
-Download the [standalone Skill ZIP](../downloads/AI-Development-Protocol-Skill.zip?raw=true) and extract the complete `ai-development-protocol/` folder. Copy that folder, including `SKILL.md`, `references/` and `LICENSE`, to the location supported by your client:
+Download the [standalone Skill ZIP](https://raw.githubusercontent.com/w0uFF/AI-Development-Protocol/main/downloads/AI-Development-Protocol-Skill.zip) and extract the complete `ai-development-protocol/` folder. Copy that folder, including `SKILL.md`, `references/` and `LICENSE`, to the location supported by your client:
 
 | Client | Project-local skill location |
 | --- | --- |

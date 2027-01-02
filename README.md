@@ -14,7 +14,7 @@ Choose **one** method. The assistant applies the same protocol either way.
 
 For coding agents that support [Agent Skills](https://agentskills.io/). Download, extract, install and activate.
 
-[**Download Skill ZIP**](downloads/AI-Development-Protocol-Skill.zip?raw=true) · [Install (EN)](docs/SETUP.en.md#recommended-agent-skill) · [Installer (FR)](docs/SETUP.fr.md#recommandé--agent-skill)
+[**Download Skill ZIP**](https://raw.githubusercontent.com/w0uFF/AI-Development-Protocol/main/downloads/AI-Development-Protocol-Skill.zip) · [Install (EN)](docs/SETUP.en.md#recommended-agent-skill) · [Installer (FR)](docs/SETUP.fr.md#recommandé--agent-skill)
 
 ### Markdown · No Skills support required
 

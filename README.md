@@ -4,7 +4,11 @@
 
 [![Protocol v1.3.0](docs/assets/version.svg)](https://github.com/w0uFF/AI-Development-Protocol/releases/tag/v1.3.0) [![MIT License](docs/assets/license.svg)](LICENSE) [![English protocol](docs/assets/english.svg)](protocol/DEVELOPMENT_PROTOCOL.en.md) [![Protocole français](docs/assets/french.svg)](protocol/DEVELOPMENT_PROTOCOL.fr.md)
 
-Build software with AI from an agreed plan to a verified release. For ChatGPT, Claude, Codex, Gemini CLI and other coding agents, from quick scripts to commercial games.
+Build software with AI from an agreed plan to a verified release, from quick scripts to commercial games.
+
+**Works with:**
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/agents/chatgpt-dark.svg"><img src="docs/assets/agents/chatgpt-light.svg" width="20" height="20" alt=""></picture> <b>ChatGPT</b>&nbsp; · &nbsp;<img src="docs/assets/agents/claude.svg" width="20" height="20" alt=""> <b>Claude</b>&nbsp; · &nbsp;<img src="docs/assets/agents/codex.svg" width="20" height="20" alt=""> <b>Codex</b>&nbsp; · &nbsp;<img src="docs/assets/agents/gemini.svg" width="20" height="20" alt=""> <b>Gemini CLI</b>&nbsp; · &nbsp;<img src="docs/assets/agents/other.svg" width="20" height="20" alt=""> <b>Other coding agents</b></p>
 
 ## Get started
 
@@ -81,4 +85,4 @@ The original 13-file ChatGPT General Protocol remains available for everyday non
 
 </details>
 
-Independent project; not affiliated with OpenAI, Anthropic, Google or any coding-agent vendor.
+Independent project; not affiliated with OpenAI, Anthropic, Google or any coding-agent vendor. [Platform mark credits](docs/assets/agents/CREDITS.md).

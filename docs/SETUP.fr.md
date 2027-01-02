@@ -8,7 +8,7 @@
 
 Utilisez le [Skill](../skills/ai-development-protocol/SKILL.md) si votre application prend en charge le [standard ouvert Agent Skills](https://agentskills.io/), la découverte de skills locaux et leurs références Markdown intégrées. Le Skill est facultatif et contient le même protocole v1.3.0 dans les deux langues ; il charge uniquement la référence appropriée. Aucun serveur MCP, service payant ni intégration propre à un modèle n’est requis.
 
-Téléchargez le ZIP du dépôt (**Code → Download ZIP**) et extrayez le dossier complet `skills/ai-development-protocol/`. Copiez ce dossier, avec `SKILL.md`, `references/` et `LICENSE`, à l’emplacement pris en charge par votre client :
+Téléchargez le [ZIP du Skill autonome](../downloads/AI-Development-Protocol-Skill.zip?raw=true) et extrayez le dossier complet `ai-development-protocol/`. Copiez ce dossier, avec `SKILL.md`, `references/` et `LICENSE`, à l’emplacement pris en charge par votre client :
 
 | Client | Emplacement du skill dans le projet |
 | --- | --- |
@@ -49,5 +49,12 @@ Discuter d'une montée en niveau seulement si le projet grandit. Aucun niveau n'
 ## 3. Démarrer et maintenir à jour
 
 La découverte et l'approbation de la feuille de route précèdent l'approbation séparée de la spécification (note d'acceptation en Lite), puis l'implémentation. Garder les livrables approuvés et preuves de test dans le dépôt. Si possible, utiliser un vrai bouton Continuer ; sinon copier le prochain prompt. Continuer ne vaut ni approbation ni preuve de réussite. Le protocole est une méthode, pas une permission ou garantie de disponibilité d'un outil/UI.
+
+## 4. Dépannage
+
+- Skill introuvable ? Vérifiez le chemin exact dans le tableau, gardez `SKILL.md` et `references/` ensemble, puis redémarrez ou actualisez la liste des skills si le client le permet.
+- Pas de fonction Skills ? Utilisez la méthode du fichier Markdown unique. Aucun installateur ni service supplémentaire n’est nécessaire.
+- Vous hésitez sur le niveau ? Décrivez le projet et laissez l’assistant recommander un niveau lors de la découverte ; aucun document propre à un niveau n’est à préparer.
+- L’assistant saute une vérification ? Demandez-lui de récupérer le périmètre approuvé et de présenter des preuves issues de l’exécution réelle ou du build exact avant de continuer.
 
 Pour la méthode généraliste originale, voir [l'ancienne version](../legacy/v1.0.0/README.md).

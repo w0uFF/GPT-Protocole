@@ -4,6 +4,7 @@
 
 - Added an optional Agent Skill for compatible coding agents, recommended when supported; the standalone Markdown workflow remains available.
 - Updated both setup guides with installation requirements and activation instructions.
+- Added a deterministic standalone Skill ZIP, a download-first README and concise troubleshooting guidance.
 
 ## v1.3.0 — Global Development Protocol
 

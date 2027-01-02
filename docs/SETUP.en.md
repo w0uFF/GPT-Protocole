@@ -8,7 +8,7 @@
 
 Use the [Agent Skill](../skills/ai-development-protocol/SKILL.md) if your application supports the open [Agent Skills standard](https://agentskills.io/), local skill discovery and bundled Markdown references. The skill is optional and contains the same v1.3.0 protocol in both languages; it loads only the appropriate reference. No MCP server, paid service or model-specific integration is required.
 
-Download the repository ZIP (**Code → Download ZIP**) and extract the complete `skills/ai-development-protocol/` folder. Copy that folder, including `SKILL.md`, `references/` and `LICENSE`, to the location supported by your client:
+Download the [standalone Skill ZIP](../downloads/AI-Development-Protocol-Skill.zip?raw=true) and extract the complete `ai-development-protocol/` folder. Copy that folder, including `SKILL.md`, `references/` and `LICENSE`, to the location supported by your client:
 
 | Client | Project-local skill location |
 | --- | --- |
@@ -49,5 +49,12 @@ The assistant recommends the smallest suitable tier at Discovery; you do not nee
 ## 3. Start and keep it current
 
 Discovery and Roadmap approval precede separate Specification approval (an acceptance note in Lite), then implementation. Keep approved artifacts and test evidence in the repo. Where supported, use a real Continue action; otherwise copy the next prompt. Continue is neither approval nor proof of a passed test. The protocol is a workflow, not a permission grant or guarantee that any tool/UI is available.
+
+## 4. Troubleshooting
+
+- Skill not found? Confirm the exact folder path in the table, keep `SKILL.md` and `references/` together, and restart or refresh the client’s skill list if supported.
+- No skills feature? Use the single Markdown method. No additional installer or service is necessary.
+- Unsure which tier? Describe the project and let the assistant recommend one at Discovery; you do not need to prepare tier-specific documents.
+- Assistant skips a verification step? Ask it to recover the approved scope and show evidence from the actual runtime or exact build before continuing.
 
 Looking for the original everyday workflow? See the [Old Version](../legacy/v1.0.0/README.md).

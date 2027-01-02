@@ -2,7 +2,7 @@
 
 **Structured AI development workflow — From DrunkGPT to GigaChadGPT.**
 
-[![Protocol v1.3.0](docs/assets/version.svg)](https://github.com/w0uFF/AI-Development-Protocol/releases/tag/v1.3.0) [![MIT License](docs/assets/license.svg)](LICENSE) · [English](protocol/DEVELOPMENT_PROTOCOL.en.md) / [Français](protocol/DEVELOPMENT_PROTOCOL.fr.md)
+[![Protocol v1.3.0](docs/assets/version.svg)](https://github.com/w0uFF/AI-Development-Protocol/releases/tag/v1.3.0) [![MIT License](docs/assets/license.svg)](LICENSE) [![English protocol](docs/assets/english.svg)](protocol/DEVELOPMENT_PROTOCOL.en.md) [![Protocole français](docs/assets/french.svg)](protocol/DEVELOPMENT_PROTOCOL.fr.md)
 
 Build software with AI from an agreed plan to a verified release. A provider-independent workflow for developers using ChatGPT, Claude, Codex, Gemini CLI and other coding agents, from quick scripts to commercial games.
 
@@ -12,15 +12,25 @@ Choose **one** method. The assistant applies the same protocol either way.
 
 ### Agent Skill · Recommended
 
-For coding agents that support [Agent Skills](https://agentskills.io/). Download, extract, install and activate.
+[**Download Skill ZIP**](https://raw.githubusercontent.com/w0uFF/AI-Development-Protocol/main/downloads/AI-Development-Protocol-Skill.zip) · [Install guide (EN)](docs/SETUP.en.md#recommended-agent-skill) · [Guide (FR)](docs/SETUP.fr.md#recommandé--agent-skill)
 
-[**Download Skill ZIP**](https://raw.githubusercontent.com/w0uFF/AI-Development-Protocol/main/downloads/AI-Development-Protocol-Skill.zip) · [Install (EN)](docs/SETUP.en.md#recommended-agent-skill) · [Installer (FR)](docs/SETUP.fr.md#recommandé--agent-skill)
+Extract the `ai-development-protocol` folder once, then follow the instruction for your coding agent:
+
+| Application | Install in your project and activate |
+| --- | --- |
+| **Codex** | `.agents/skills/` → `$ai-development-protocol` |
+| **Claude Code** | `.claude/skills/` → `/ai-development-protocol` |
+| **Gemini CLI** | `.agents/skills/` or `.gemini/skills/` → discover with `/skills list` |
+
+Requires a client that supports [Agent Skills](https://agentskills.io/) and bundled references. Restart/refresh skill discovery if needed.
 
 ### Markdown · No Skills support required
 
-For ChatGPT/Claude Projects, plain chats and other agents. Download one file and attach it.
-
 [**Download English (.md)**](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.en.md) · [**Télécharger français (.md)**](https://github.com/w0uFF/AI-Development-Protocol/releases/download/v1.3.0/DEVELOPMENT_PROTOCOL.fr.md)
+
+- **ChatGPT Projects / Claude Projects:** attach the Markdown file to project knowledge or sources.
+- **Regular chat:** attach the Markdown file directly to the conversation.
+- **Other AI apps and coding agents:** use the Skill if supported; otherwise attach or reference the Markdown file in your workspace.
 
 **Start with one request:**
 
@@ -56,13 +66,7 @@ A menu opens while a player holds a key. The game misses the release event, leav
 - **Full-tier tooling.** One-click verified test launches, isolated F9 tuning, versioned profiles and fresh-eyes QA.
 - **Honest handoffs.** Distinguish verified outcomes, remaining defects, human verification and next actions.
 
-## Compatibility
-
-| Environment | Recommended approach |
-| --- | --- |
-| Codex, Claude Code, Gemini CLI with local Agent Skills support | [Skill](docs/SETUP.en.md#recommended-agent-skill) |
-| ChatGPT Projects, Claude Projects, plain chat | [Markdown](docs/SETUP.en.md#alternative-single-markdown-file) |
-| Other CLI/IDE agents or AI apps | Skill if supported; otherwise Markdown |
+## Compatibility and limitations
 
 Installation and automatic discovery depend on the client and version. The protocol is a set of instructions, not a new model, plugin permission, persistent memory service or guarantee of flawless code. It does not grant tool permissions or unattended execution. Always review real results and approve releases separately.
 

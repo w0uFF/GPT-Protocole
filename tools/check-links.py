@@ -16,9 +16,8 @@ def anchors(p):
   count=counts.get(name,0);counts[name]=count+1
   found.add(name if count==0 else f"{name}-{count}")
  return found
-bad=[];n=0;files=sorted(root.rglob("*.md"))
+bad=[];n=0;files=sorted(p for p in root.rglob("*.md") if ".git" not in p.parts)
 for p in files:
- if ".git" in p.parts:continue
  text=p.read_text(encoding="utf-8")
  text=re.sub(r'^\s*(?:\x60{3}|~{3}).*?^\s*(?:\x60{3}|~{3})','',text,flags=re.M|re.S)
  links=re.findall(r'\]\(([^)]+)\)',text)+re.findall(r'^\s*\[[^\]]+\]:\s+(\S+)',text,re.M)
